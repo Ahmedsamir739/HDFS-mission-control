@@ -2,7 +2,15 @@
 
 A small web app for browsing and managing an **HDFS** cluster from your browser, built with **Flask** and the **WebHDFS REST API**. No Hadoop installation is needed on the machine that runs it.
 
-![Screenshot](<img width="1221" height="776" alt="image" src="https://github.com/user-attachments/assets/77fa13f1-a771-4490-93ad-9507e0c3021f" />)
+![Screenshot]
+<img width="1222" height="717" alt="image" src="https://github.com/user-attachments/assets/e5eec833-0b4c-47c6-ab8f-7f46b795aafd" />
+<img width="1221" height="776" alt="image" src="https://github.com/user-attachments/assets/a5b1ae2f-6c7f-4e44-a0b2-e5ff4bf69845" />
+<img width="1527" height="728" alt="image" src="https://github.com/user-attachments/assets/c78cc07f-4ab0-48ad-a1f6-91bbbcd21760" />
+<img width="1026" height="562" alt="image" src="https://github.com/user-attachments/assets/7bb6b31d-9261-4536-8cf0-ff4d5456e30e" />
+<img width="784" height="614" alt="Screenshot 2026-12-18 133623" src="https://github.com/user-attachments/assets/5de3f14f-3436-4de2-82df-0b48abd0e4ff" />
+<img width="1025" height="237" alt="image" src="https://github.com/user-attachments/assets/6d8abfb7-38e5-45b7-904e-a68c2fff880c" />
+<img width="1027" height="265" alt="image" src="https://github.com/user-attachments/assets/25659dbc-9eeb-4bd1-a1be-dcdcd84330fb" />
+
 
 ## Features
 
