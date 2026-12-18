@@ -154,7 +154,5 @@ This is a learning / local-development tool. There is **no login**, deletes are 
 
 ## Ideas for the future
 
-- Rename / move files
-- Search inside the current folder
 - Authentication
 - Kerberos support
