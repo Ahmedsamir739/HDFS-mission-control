@@ -2,7 +2,7 @@
 
 A small web app for browsing and managing an **HDFS** cluster from your browser, built with **Flask** and the **WebHDFS REST API**. No Hadoop installation is needed on the machine that runs it.
 
-![Screenshot](screenshot.png)
+![Screenshot](<img width="1221" height="776" alt="image" src="https://github.com/user-attachments/assets/77fa13f1-a771-4490-93ad-9507e0c3021f" />)
 
 ## Features
 
