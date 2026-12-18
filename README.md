@@ -5,27 +5,34 @@ A small web app for browsing and managing an **HDFS** cluster from your browser,
 ## Screenshots
 
 ### Main page
-![Main page](snapshots/overview.png)
+<img width="1222" height="717" alt="Screenshot 2026-12-18 133425" src="https://github.com/user-attachments/assets/9d55ce4b-1914-445c-995a-73c10b3a5e03" />
+
 
 The main page. It shows the current path, the upload and "New Folder" controls, and a summary of the folder (total size, number of files and directories).
 
 ### Files and folders table
-![Files and folders table](snapshots/files-table.png)
+<img width="1026" height="562" alt="Screenshot 2026-12-18 133604" src="https://github.com/user-attachments/assets/51c554c2-e43b-4b20-a6cd-90ebb48eea77" />
+
+
 
 Every item shows its size, owner, permissions, replication and modified time. Files have Preview and Download buttons, and everything has a Delete button.
 
 ### Uploading a file
-![Uploading a file](snapshots/upload.png)
+<img width="784" height="614" alt="Screenshot 2026-12-18 133623" src="https://github.com/user-attachments/assets/4e533580-60d7-46cc-a7c9-3e683d20cd6f" />
+
+
 
 Click Browse to pick a file from your computer, then press "Upload to HDFS" to send it to the current folder.
 
 ### Cluster storage
-![Cluster storage](snapshots/storage.png)
+<img width="1025" height="238" alt="Screenshot 2026-12-18 133545" src="https://github.com/user-attachments/assets/d81357ec-c774-4059-aa81-acce6bee6cb8" />
+
 
 A live view of the cluster's used, free and total space, with a capacity bar.
 
 ### Command audit log
-![Command audit log](snapshots/command-log.png)
+<img width="1027" height="265" alt="Screenshot 2026-12-18 133651" src="https://github.com/user-attachments/assets/06f548d6-ab12-49ea-88ea-fd5b1c120432" />
+
 
 Every action is saved as the equivalent `hdfs dfs` command, with an OK or ERR badge and a re-run button.
 
